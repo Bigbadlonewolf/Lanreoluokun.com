@@ -12,7 +12,7 @@ New York, NY · Open to Remote
 
 Targeting Security Architect and Cloud Security Architect roles at banks, fintechs, and regulated financial institutions.
 
-[LinkedIn](https://linkedin.com/in/lanre-oluokun-04256040) · [GitHub](https://github.com/Bigbadlonewolf) · [Email](mailto:lanreolu88@gmail.com)
+[LinkedIn](https://linkedin.com/in/lanre-oluokun) · [GitHub](https://github.com/Bigbadlonewolf) · [Email](mailto:lanreolu88@gmail.com)
 
 I design cloud security controls for regulated industries, mostly financial services, on GCP, Zero Trust, and compliance-as-code. Then I write down the reasoning: the options I rejected, the trade-offs I accepted, and the assumptions I have not verified. My architecture-titled experience is one year as a Cloud Security Architect at ATBOD (Sep 2022 – Aug 2023), and since September 2024 I have been in the Go Cloud Careers Executive Architect Program, a scenario-based architecture training program. Alongside that: a decade in retail banking and a few years running my own logistics business in Lagos.
 
