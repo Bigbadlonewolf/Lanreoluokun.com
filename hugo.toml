@@ -1,16 +1,16 @@
 baseURL = "https://bigbadlonewolf.github.io/Lanreoluokun.com/"
 locale = "en-us"
-title = "Cybersecurity Architect"
+title = "Cloud Security & Vulnerability Engineer"
 
 [params]
   name = "Lanre Oluokun"
-  role = "Cybersecurity Architect"
-  tagline = "I design security controls that fail closed. In banking, a control that fails open under stress is a control with a documented bypass, so I write down every assumption before I defend it out loud."
+  role = "Cloud Security & Vulnerability Engineer (GCP)"
+  tagline = "I find cloud vulnerabilities, rank them by real risk, and get them fixed. The controls I build fail closed, and I write down every assumption before I defend it out loud."
   github = "https://github.com/Bigbadlonewolf"
   linkedin = "https://linkedin.com/in/lanre-oluokun"
   email = "lanreolu88@gmail.com"
   location = "New York, NY"
-  certifications = ["CISSP", "CCSP", "CISM", "ISSAP", "GCP Professional Cloud Architect", "CHCSS 310"]
+  certifications = ["CISSP", "CCSP", "CISM", "ISSMP", "GCP Professional Cloud Architect", "CHCSS 310"]
   employers = ["LOG(N) Pacific", "ATBOD", "First Bank of Nigeria Ltd", "British American Tobacco"]
 
 [markup.goldmark.renderer]
