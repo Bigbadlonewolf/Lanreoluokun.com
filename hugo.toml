@@ -1,17 +1,17 @@
 baseURL = "https://bigbadlonewolf.github.io/Lanreoluokun.com/"
 locale = "en-us"
-title = "Cloud Security & Vulnerability Engineer"
+title = "Vulnerability Management & Technology Risk"
 
 [params]
   name = "Lanre Oluokun"
-  role = "Cloud Security & Vulnerability Engineer (GCP)"
-  tagline = "I find cloud vulnerabilities, rank them by real risk, and get them fixed. The controls I build fail closed, and I write down every assumption before I defend it out loud."
+  role = "Vulnerability Management & Technology Risk"
+  tagline = "I find vulnerabilities, rank them by real risk, and track them to closure. CVSS, CISA KEV, EPSS and asset criticality set the order, not the scanner's color. Nine years in regulated banking before that."
   github = "https://github.com/Bigbadlonewolf"
   linkedin = "https://linkedin.com/in/lanre-oluokun"
   email = "lanreolu88@gmail.com"
   location = "New York, NY"
-  certifications = ["CISSP", "CCSP", "CISM", "ISSMP", "GCP Professional Cloud Architect", "CHCSS 310"]
-  employers = ["LOG(N) Pacific", "ATBOD", "First Bank of Nigeria Ltd", "British American Tobacco"]
+  certifications = ["CISSP", "CCSP", "CISM", "ISSMP", "CHCSS 310"]
+  employers = ["LOG(N) Pacific", "ATBOD", "First Bank of Nigeria (Head of Retail Banking)", "British American Tobacco"]
 
 [markup.goldmark.renderer]
   unsafe = true
@@ -19,6 +19,11 @@ title = "Cloud Security & Vulnerability Engineer"
 [markup.highlight]
   style = "monokai"
   lineNos = false
+
+[[menu.main]]
+  name = "Labs"
+  url = "/about/#labs"
+  weight = 1
 
 [[menu.main]]
   name = "Design Cases"

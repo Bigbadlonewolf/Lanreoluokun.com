@@ -42,9 +42,7 @@ Cases 1 to 4 concern the same illustrative regional US bank. One population, one
 
 ## What these are grounded in
 
-[Compliance as Code](https://github.com/Bigbadlonewolf/COMPLIANCE_AS_CODE) is public. OPA and Rego evaluate Terraform plan output in CI against PCI DSS v4.0, SOC 2 and NIST 800-53, gated so a non-compliant change cannot merge. 163 of 163 policy tests pass (verified 5 August 2026, OPA 0.68.0).
-
-BankVault and the JIT Access Broker are private reference builds for privileged access on GCP. They are validated, not deployed: `terraform validate` passes against the real provider and a mocked pytest suite runs green, but nothing has run against a live project. That distinction does real work in Case 1, where the design turns on what the access broker deliberately cannot do.
+The cases draw on private reference builds for policy checks on Terraform plans and just-in-time privileged access on GCP. Those builds are not public, and they were validated, not deployed against live production systems. The public evidence for my hands-on work is the labs listed on the About page.
 
 ## Principles distilled
 

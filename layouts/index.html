@@ -13,10 +13,17 @@
 
 {{ partial "credibility.html" . }}
 
+<span class="eyebrow">Labs</span>
+<div class="register">
+  <div class="register-entry js-anim" data-anim="card"><div class="entry-meta"><span class="entry-id">LAB-03</span><span class="status-badge status-accepted">Complete</span></div><span class="entry-title"><a href="https://github.com/Bigbadlonewolf/cloud-vuln-lab">cloud-vuln-lab: two scanners, planted flaws</a><span class="entry-desc">8 known exploited CVEs and 13 weak settings planted on cloud servers, answer key written first. Nessus and OpenVAS each found 9 of 10 with login, 10 of 10 together. Nessus Critical and High went from 190 to 0, every fix proved by re-scan, lab torn down with evidence.</span></span></div>
+  <div class="register-entry js-anim" data-anim="card"><div class="entry-meta"><span class="entry-id">LAB-02</span><span class="status-badge status-accepted">Complete</span></div><span class="entry-title"><a href="https://github.com/Bigbadlonewolf/harbor-point-tech-risk-lab">harbor-point-tech-risk-lab: technology risk for a fictional bank</a><span class="entry-desc">Risk register, policies, control tests, an NYDFS Part 500 gap assessment and a board report for a fictional New York community bank.</span></span></div>
+  <div class="register-entry js-anim" data-anim="card"><div class="entry-meta"><span class="entry-id">LAB-01</span><span class="status-badge status-accepted">Complete</span></div><span class="entry-title"><a href="https://github.com/Bigbadlonewolf/vuln-mgmt-lab">vuln-mgmt-lab: home VM program</a><span class="entry-desc">3 scanners, KEV/EPSS triage, 10 of 10 P1 findings fixed in 0–3 days (MTTR 1.6 days), proved by re-scan. The target is built to be vulnerable, so it shows process, not real-world findings.</span></span></div>
+</div>
+
 {{ $cases := where .Site.RegularPages "Section" "design-cases" }}
 
 {{ if $cases }}
-<span class="eyebrow">Design Cases</span>
+<span class="eyebrow">Design Cases (study writing)</span>
 <div class="register">
   {{ range $i, $c := $cases.ByTitle }}
     {{ $status := $c.Params.status | default "Accepted" }}
@@ -40,8 +47,8 @@
 {{ end }}
 
 <section class="engage-card js-anim" data-anim="fade">
-  <h2>Hiring a cloud security or vulnerability engineer for a regulated shop?</h2>
-  <p>You need someone who can rank findings by real risk, get them fixed with system owners, and explain the decision to an auditor and a skeptical engineer in the same meeting. That is the job I want, at banks, fintechs, and other regulated financial institutions. Vulnerability management, GCP security, just-in-time access, policy-as-code. Start a conversation and I will walk you through the reasoning behind any of it.</p>
+  <h2>Hiring for vulnerability management or technology risk in a regulated shop?</h2>
+  <p>You need someone who can rank findings by real risk, get them fixed with system owners, and explain the decision to an auditor and a skeptical engineer in the same meeting. That is the job I want, at banks, fintechs, and other regulated financial institutions. Start a conversation and I will walk you through the reasoning behind any of it.</p>
   <div class="engage-actions">
     {{ with .Site.Params.email }}<a href="mailto:{{ . }}">Email me ↗</a>{{ end }}
     <a href="{{ .Site.Params.linkedin }}" target="_blank" rel="noopener" class="secondary">LinkedIn ↗</a>

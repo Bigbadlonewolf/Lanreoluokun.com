@@ -1,45 +1,24 @@
-# Lanre Oluokun — Security Architecture
+# Lanre Oluokun — Vulnerability Management & Technology Risk
 
 **Live site:** [bigbadlonewolf.github.io/Lanreoluokun.com](https://bigbadlonewolf.github.io/Lanreoluokun.com/)
 
-Architecture decisions, security engineering, and governance work — written down, not just talked about.
+Portfolio site: my public labs, design study writing and the reasoning behind both.
 
-This is my working notebook: architecture decision records, portfolio projects, and the reasoning behind both. Ten years in retail banking, a rebuilt career in cloud and security architecture, and a habit of documenting decisions before defending them in a room.
+## Labs
 
----
-
-## What's here
-
-| Section | Description |
+| Lab | What it shows |
 | --- | --- |
-| **ADRs** | Architecture Decision Records with status (`Accepted` / `Proposed` / `In Review`). Written before the meeting, not after. |
-| **Projects** | Portfolio work with real constraints, real blockers, and real trade-offs. |
-| **About** | The arc: Lagos retail banker → career rebuild → cloud security architect. |
-
----
-
-## Current portfolio
-
-| Project | Description | Status |
-| --- | --- | --- |
-| **PRJ-001 — Compliance as Code** | OPA/Rego policy enforcement mapped to PCI DSS v4.0, SOC 2, and NIST 800-53. Gated CI pipeline. 116/116 passing policy tests. | ✅ Shipped |
-| **PRJ-002 — SecureVault** | Event-driven GCP misconfiguration detection (SCC SHA → Pub/Sub → Cloud Function → email alerts). Architecture complete; deployment pending. | 🔄 In Review |
-| **PRJ-003 — BankVault** | Just-in-time privilege elevation broker on GCP Privileged Access Manager. Validated with `terraform validate` and a green pytest suite; not deployed. | ✅ Architecture accepted, not deployed |
-
----
+| [cloud-vuln-lab](https://github.com/Bigbadlonewolf/cloud-vuln-lab) | Two scanners against planted flaws; 190 → 0 Nessus Critical/High, fixes proved by re-scan |
+| [harbor-point-tech-risk-lab](https://github.com/Bigbadlonewolf/harbor-point-tech-risk-lab) | Technology risk program for a fictional New York bank |
+| [vuln-mgmt-lab](https://github.com/Bigbadlonewolf/vuln-mgmt-lab) | Home VM program; 10/10 P1 fixed, MTTR 1.6 days |
 
 ## Tech stack
 
 - **Generator:** Hugo (no theme; custom layouts in `/layouts`)
 - **CI/CD:** GitHub Actions → GitHub Pages
-- **Hosting:** GitHub Pages at `bigbadlonewolf.github.io/Lanreoluokun.com`
-
----
 
 ## Run locally
 
 ```bash
 hugo server
 ```
-
-Site available at `http://localhost:1313`.

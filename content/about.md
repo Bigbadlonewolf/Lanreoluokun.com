@@ -2,66 +2,60 @@
 title: "About"
 recordID: "REC-000"
 status: "Accepted"
-date: 2026-12-06
-summary: "Cloud security and vulnerability engineer, GCP. Vulnerability management at LOG(N) Pacific, GCP security reference architectures at ATBOD, public builds since, and nine years in regulated retail banking before that."
+date: 2026-12-29
+summary: "Vulnerability management and technology risk. Vulnerability management at LOG(N) Pacific, GCP security at ATBOD, public labs since, and nine years in regulated retail banking before that."
 ---
 
-**Cloud Security & Vulnerability Engineer (GCP) · Regulated Financial Services · CISSP, CCSP, CISM, ISSMP**
+**Vulnerability Management & Technology Risk · Regulated Financial Services · CISSP, CCSP, CISM, ISSMP**
 
 New York, NY · Open to Remote
 
-Targeting Cloud Security Engineer and Vulnerability Management roles at banks, fintechs, and regulated financial institutions.
+Targeting vulnerability management and technology risk roles at banks, fintechs, and regulated financial institutions.
 
 [LinkedIn](https://linkedin.com/in/lanre-oluokun) · [GitHub](https://github.com/Bigbadlonewolf) · [Email](mailto:lanreolu88@gmail.com)
 
-I find cloud vulnerabilities, rank them by real risk, and get them fixed. CVSS, CISA KEV, EPSS and asset criticality set the order, not the scanner's color. I also build the controls that stop the same finding coming back: just-in-time access with no standing admin, auto-remediation on GCP, and policy checks on Terraform plans before anything deploys.
+I find vulnerabilities, rank them by real risk, and track them to closure. CVSS, CISA KEV, EPSS and asset criticality set the order, not the scanner's color. Before security I spent nine years at First Bank of Nigeria, ending as Head of Retail Banking across four branches, where audits and regulatory exams were part of the job.
 
-Then I write down the reasoning: the options I rejected, the trade-offs I accepted, and the assumptions I have not verified. Every project carries that record, reversals included.
+## How I work
 
-## How I decide
+**I write the answer key before the first scan.** In cloud-vuln-lab I planted 10 known flaws and 13 weak settings, wrote them down, then measured what each scanner actually found. That is how I know Nessus missed the Samba flaw and OpenVAS did not name PrintNightmare.
 
-Security work is judged on decisions, not deliverables. Three habits:
+**I prove fixes by re-scan, not by ticket status.** A finding closes when the next scan says it is gone. In cloud-vuln-lab, Nessus Critical and High went from 190 to 0 that way.
 
-**I name the condition that would kill my own decision.** For BankVault I chose a custom just-in-time access broker over Google's Privileged Access Manager, then in Preview, and wrote down one exit condition: re-evaluate at general availability. PAM reached GA, the re-evaluation told me to delete code I had just written, and the managed service replaced the grant-issuance mechanism. The original decision carries a supersession note and a table of which sections stand and which fell.
-
-**I put designs under adversarial review and publish what it finds.** The compliance-as-code audit log records three external review rounds and 37 documented findings. One round found an encryption check that passed when the field was `null`. Another found a bug I introduced myself while fixing a different one, written up rather than quietly reverted.
-
-**I write down what a control cannot do.** A policy engine reading Terraform plan output can enforce "you must declare a value." It cannot enforce "that value is truthful," because verifying that needs runtime knowledge the plan JSON does not contain. That gap belongs in the limitations section, not behind a weaker workaround.
+**I write down what a lab cannot prove.** Every lab says what it does not show. A server built to be vulnerable proves process, not real-world findings.
 
 ## What I do
 
 - Vulnerability management: scan, rank by CVSS, KEV, EPSS and asset criticality, drive the fix, re-scan
-- Cloud security on GCP: IAM, just-in-time access, network segmentation, auto-remediation
-- Policy-as-code with OPA/Rego, enforced in CI
-- Control mapping to PCI DSS, SOC 2 and NIST 800-53, with dated evidence
-- Risk documentation: POA&M, risk register, written risk acceptance
+- Technology risk: risk registers, control tests, written risk acceptance, board reporting
+- Compliance mapping: NYDFS Part 500, NIST 800-53, PCI DSS, CIS Benchmarks
+- Cloud security on GCP and Azure: IAM, just-in-time access, network segmentation
 
 ## Career
 
-**Independent Security Research · Self-employed**  
+**Independent Security Researcher · Self-employed**  
 Sep 2024 – Present (New York)
 
-- Built and published the projects below: a vulnerability management lab, GCP auto-remediation, a just-in-time access broker, and compliance-as-code.
-- Each repo states its verification status rather than implying it. Implementation is AI-assisted; I make the design calls and review every output.
+- Built and published the labs below. Each one states what it does not prove.
+- Implementation is AI-assisted; I make the design calls and review every output.
 
 **Cloud Vulnerability Engineer · LOG(N) Pacific**  
 Sep 2023 – Aug 2024 (Contract, Remote)
 
-- Ran vulnerability management across 80–200 Windows and Linux assets with Tenable/Nessus, Qualys and OpenVAS.
+- Ran vulnerability management across 80–200 Windows and Linux assets with Tenable/Nessus, Qualys and Wazuh.
 - Ranked findings by CVSS, CISA KEV, EPSS and Tenable VPR, and raised ServiceNow tickets for system owners to fix them.
 - Sent weekly remediation reports to my supervisor and the IT director.
-- Wrote KQL queries in Microsoft Sentinel and managed Microsoft Defender for Endpoint posture and device compliance.
+- Wrote KQL queries in Microsoft Sentinel and worked in Microsoft Defender for Endpoint.
 - Assessed Azure workloads against CIS Benchmarks and wrote incident response runbooks.
 
 **Cloud Security Architect · ATBOD**  
-Sep 2022 – Aug 2023 (Full-time, New Jersey)
+Sep 2022 – Aug 2023 (Full-time, Remote)
 
 - Implemented GCP-focused security reference architectures adopted as deployment baselines.
 - Removed standing admin access with just-in-time elevation on Google Cloud Identity.
 - Implemented project- and subnet-level segmentation with deny-all defaults and explicit allow rules.
-- Replaced shared credentials with SSO and MFA aligned to NIST SP 800-63.
 - Administered joiner, mover and leaver access, with regular access reviews.
-- Managed customer-managed encryption keys in AWS KMS and Azure Key Vault for hybrid workloads.
+- Managed customer-managed encryption keys in AWS KMS for hybrid workloads.
 
 **Founder & Managing Director · Bloominglo Limited**  
 Jun 2017 – Jan 2021 (Lagos, Nigeria)
@@ -69,12 +63,16 @@ Jun 2017 – Jan 2021 (Lagos, Nigeria)
 - Founded and ran a logistics business supplying promotional items to Nestlé Nigeria as a third-party supplier.
 - Built a team of 15 and led new-client acquisition and retention.
 
-**Senior Relationship Manager · First Bank of Nigeria**  
-Feb 2008 – Jun 2017 (Full-time, Lagos, Nigeria)
+**Head of Retail Banking · First Bank of Nigeria**  
+Feb 2013 – Mar 2017 (Full-time, Lagos, Nigeria)
 
-- Managed 200+ client relationships and supervised 20+ operations and retail staff.
-- Ran KYC and customer due diligence and reviewed AML alerts.
+- Led retail banking across four branches and 60+ staff.
 - Answered internal audit and Central Bank examination requests and tracked each to closure within its deadline.
+
+**Senior Relationship Manager · First Bank of Nigeria**  
+Feb 2008 – Jan 2013 (Full-time, Lagos, Nigeria)
+
+- Managed client relationships and ran KYC and customer due diligence.
 
 **IT Help Desk Officer · British American Tobacco**  
 Apr 2006 – Feb 2008 (Contract, Ibadan, Nigeria)
@@ -90,9 +88,29 @@ Jun 2025 – Present (training program; internship since Jul 2025)
 - Assigned research, written reports and cloud design projects.
 - Cloud reference architectures for a healthcare organization and a law firm, each with a written risk assessment.
 
-## Projects
+## Labs
 
-Independent portfolio work, not client engagements. The scenarios are set in financial services because that is the industry I know best and the one I am targeting.
+Independent lab work, not client engagements. Set in financial services because that is the industry I know best and the one I am targeting.
+
+### cloud-vuln-lab: two scanners, planted flaws
+
+**What it is:** Five cloud servers with 8 known exploited CVEs (10 instances) and 13 weak settings planted, answer key written before the first scan. Scanned with Nessus and OpenVAS, with and without login.
+
+**Result:** Each scanner found 9 of 10 flaws with login; together 10 of 10. Nessus Critical and High went from 190 to 0, every fix proved by re-scan, two risks formally accepted, and the lab torn down with evidence.
+
+**Limit:** The servers were built to be vulnerable, so this shows scanner coverage and process, not real-world findings.
+
+[View on GitHub](https://github.com/Bigbadlonewolf/cloud-vuln-lab)
+
+### harbor-point-tech-risk-lab: technology risk for a fictional bank
+
+**What it is:** A technology risk program for a fictional New York community bank, on synthetic data.
+
+**Result:** Risk register, policies, control tests, an NYDFS Part 500 gap assessment and a board report.
+
+**Limit:** Fictional bank and synthetic data.
+
+[View on GitHub](https://github.com/Bigbadlonewolf/harbor-point-tech-risk-lab)
 
 ### vuln-mgmt-lab: vulnerability management, end to end
 
@@ -104,54 +122,22 @@ Independent portfolio work, not client engagements. The scenarios are set in fin
 
 [View on GitHub](https://github.com/Bigbadlonewolf/vuln-mgmt-lab)
 
-### SecureVault: GCP auto-remediation
-
-**What it is:** Security Command Center findings publish to Pub/Sub. A Cloud Function classifies them, applies a fix, writes an audit record to Firestore and BigQuery, and sends an alert. Built with Terraform, CMEK throughout, and a least-privilege custom role for the remediator.
-
-**Result:** The open-firewall path is proven end to end in a live GCP project with a simulated finding: detected, disabled, logged and alerted.
-
-**Limit:** Over-privileged service accounts are alert-only by design; an ADR records why automated IAM stripping was rejected. Deployment is manual: CI validates, it does not promote.
-
-[View on GitHub](https://github.com/Bigbadlonewolf/SecureVault)
-
-### BankVault: just-in-time access broker
-
-**What it is:** Time-bound access to credit-report data with no standing privileged access. Grants run through Google's Privileged Access Manager, with an MFA-freshness check and an append-only audit ledger.
-
-**Result:** 43 Terraform-managed resources applied to GCP, both PAM entitlements live, separation of duties configured. Six ADRs, two of them reversed in the open.
-
-**Limit:** No identity provider is wired yet, so the broker denies every request by design. The end-to-end demonstration is pending.
-
-[View on GitHub](https://github.com/Bigbadlonewolf/bankvault)
-
-### COMPLIANCE_AS_CODE: OPA/Rego policy pipeline
-
-**What it is:** OPA/Rego policies evaluated against Terraform plans. Each control is written once, and PCI DSS v4.0, SOC 2 and NIST 800-53 citations reference the same rule.
-
-**Result:** 163 passing policy tests in CI. Three external adversarial review rounds produced 37 documented findings, each recorded with its fix or its reason for staying open.
-
-**Limit:** Coverage is partial, and CONTROL_COVERAGE.md says which controls are only partly automated.
-
-[View on GitHub](https://github.com/Bigbadlonewolf/COMPLIANCE_AS_CODE)
-
 ## Certifications
 
 - CISSP: Certified Information Systems Security Professional (ISC²)
 - CCSP: Certified Cloud Security Professional (ISC²)
 - CISM: Certified Information Security Manager (ISACA)
 - ISSMP: Information Systems Security Management Professional (ISC²)
-- GCP Professional Cloud Architect (Google Cloud)
 - CC: Certified in Cybersecurity (ISC²)
 - CHCSS 310: Certified Hands-On Cybersecurity Specialist (KERNELiOS, 2024)
 
 ## Technical skills
 
-- Vulnerability management: Tenable/Nessus, Qualys, OpenVAS, CVSS, CISA KEV, EPSS, POA&M
-- Cloud: GCP (primary), Microsoft Azure; AWS for key management only
-- Identity and access: IAM, PAM, RBAC, MFA, SSO, just-in-time access, NIST SP 800-63
-- Policy-as-code: OPA/Rego, Conftest, Terraform, GitHub Actions
+- Vulnerability management: Tenable/Nessus, Qualys, OpenVAS, Wazuh, CVSS, CISA KEV, EPSS, POA&M
+- Risk and compliance: risk registers, control testing, NYDFS Part 500, NIST SP 800-53, PCI DSS v4.0, CIS Benchmarks, KYC/CDD
+- Cloud: GCP, Microsoft Azure; AWS for key management only
+- Identity and access: IAM, PAM, RBAC, just-in-time access
 - Monitoring: Microsoft Sentinel and KQL, Microsoft Defender for Endpoint
-- Compliance: PCI DSS v4.0, SOC 2, NIST SP 800-53, CIS Benchmarks, KYC/CDD
 
 ## Education
 
