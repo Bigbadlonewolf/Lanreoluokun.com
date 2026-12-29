@@ -1,13 +1,13 @@
 ---
 title: "ADR-005: Regional Data Residency and Hierarchical Encryption"
-author: "Lanre — Cloud Security / Enterprise Architect"
+author: "Lanre Oluokun"
 date: "2026-08-20"
 tags: ["architecture", "security", "cloud", "compliance", "ADR", "data-residency"]
 description: "Regional data residency with hierarchical customer-managed encryption keys for a multi-jurisdictional claims portal, with the critique, fixes, and validation that followed."
 aliases: ["/posts/adr-data-residency-and-loyalty-security/"]
 ---
 
-> **Author:** Lanre — Cloud Security / Enterprise Architect  
+> **Author:** Lanre Oluokun  
 > **Certifications:** CISSP, CCSP, CISM, ISSMP  
 > **Date:** 2026-08-20
 
@@ -41,7 +41,7 @@ The companion record is [ADR-006: Security Architecture for a Retail Loyalty Pla
 |-------|-------|
 | **Status** | Proposed |
 | **Date** | 2026-08-20 |
-| **Author** | Lanre — Cloud Security / Enterprise Architect |
+| **Author** | Lanre Oluokun |
 | **Deciders** | Enterprise Architect, DPO, Legal Counsel, Cloud Engineering |
 
 

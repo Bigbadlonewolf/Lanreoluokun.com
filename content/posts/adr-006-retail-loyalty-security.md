@@ -1,12 +1,12 @@
 ---
 title: "ADR-006: Security Architecture for a Retail Loyalty Platform"
-author: "Lanre — Cloud Security / Enterprise Architect"
+author: "Lanre Oluokun"
 date: "2026-08-19"
 tags: ["architecture", "security", "cloud", "compliance", "ADR", "PCI-DSS", "loyalty-platform", "zero-trust"]
 description: "A Zero Trust security approach for a cloud-native retail loyalty platform, including the PCI-DSS scope decision and loyalty-specific fraud controls, with the critique and fixes that followed."
 ---
 
-> **Author:** Lanre — Cloud Security / Enterprise Architect  
+> **Author:** Lanre Oluokun  
 > **Certifications:** CISSP, CCSP, CISM, ISSMP  
 > **Date:** 2026-08-20
 
