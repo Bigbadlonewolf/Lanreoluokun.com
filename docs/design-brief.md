@@ -15,7 +15,7 @@ Current flow: Hero → Projects register → ADRs register (home) / About page v
 New flow, same content, restructured for scan-and-credibility in the first viewport:
 
 1. **Hero** — name, role, location, tagline (verbatim from `hugo.toml` params). Add a vertical "seal" rule treatment (see Colors) instead of the current flat 2px line — this is the one purely decorative addition and it's typographic, not an image/icon.
-2. **Credibility strip** (new section, zero new copy) — pulls the certifications and prior-employer names that already exist in `about.md` ("CISSP, CCSP, CISM, ISSAP, and GCP Professional Cloud Architect"; "First Bank of Nigeria", "BAT", "ATBOD", "LOG(N) Pacific") into a single horizontal strip directly under the hero, before the visitor has to click into About. Recruiters skim — credentials need to be visible in the first scroll, not buried on page two.
+2. **Credibility strip** (new section, zero new copy) — pulls the certifications and prior-employer names that already exist in `about.md` ("CISSP, CCSP, CISM, ISSMP"; "First Bank of Nigeria", "BAT", "ATBOD", "LOG(N) Pacific") into a single horizontal strip directly under the hero, before the visitor has to click into About. Recruiters skim — credentials need to be visible in the first scroll, not buried on page two.
 3. **Projects register** — same data-driven loop from `index.html`, restyled as cards instead of table rows (see Architecture detail below). Entry copy (`title`, `summary`, `status`) unchanged.
 4. **Records (ADRs) register** — same treatment as Projects, visually distinguished by the existing status-badge system (Accepted / Proposed / In Review) — that system already does real work, keep it, just give it more visual weight.
 5. **About** (separate page, nav-linked, unchanged route) — same prose, restyled `doc-body` typography only.
@@ -68,7 +68,7 @@ All scroll-triggered animation uses a single shared `IntersectionObserver` (one 
 
 No customer testimonials exist (this is a portfolio, not a SaaS product) — the equivalent trust signal for a recruiter audience is **credentials + employer pedigree**, both already written in `about.md`. Reformat, don't rewrite:
 
-- **Certifications row:** CISSP · CCSP · CISM · ISSAP · GCP Professional Cloud Architect (pulled verbatim from `about.md` line 13, split on the existing text)
+- **Certifications row:** CISSP · CCSP · CISM · ISSMP
 - **Career strip:** First Bank of Nigeria → BAT → ATBOD → LOG(N) Pacific (pulled verbatim from `about.md`, rendered as a compact left-to-right sequence with thin connecting rule, not a full timeline component — keep it to one line on desktop, wraps on mobile)
 - **Placement:** Directly below the hero, above the Projects register — first-viewport-or-one-scroll visibility. This is the highest-leverage placement for cold traffic (recruiters who found the GitHub Pages link and have ~5 seconds before deciding to keep reading).
 - **Format:** Plain text strip with bronze (`--seal`) dividers between items, mono font (`--mono`) at small size — matches the existing `.eyebrow` / `.entry-id` typographic language already in the codebase, so it reads as part of the system rather than a bolted-on badge row.

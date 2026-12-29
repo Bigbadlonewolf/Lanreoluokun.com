@@ -8,7 +8,7 @@ aliases: ["/posts/adr-data-residency-and-loyalty-security/"]
 ---
 
 > **Author:** Lanre — Cloud Security / Enterprise Architect  
-> **Certifications:** CISSP, CCSP, CISM, ISSAP, GCP-PCA  
+> **Certifications:** CISSP, CCSP, CISM, ISSMP  
 > **Date:** 2026-08-20
 
 ---

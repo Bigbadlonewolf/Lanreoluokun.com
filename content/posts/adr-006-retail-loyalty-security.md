@@ -7,7 +7,7 @@ description: "A Zero Trust security approach for a cloud-native retail loyalty p
 ---
 
 > **Author:** Lanre — Cloud Security / Enterprise Architect  
-> **Certifications:** CISSP, CCSP, CISM, ISSAP, GCP-PCA  
+> **Certifications:** CISSP, CCSP, CISM, ISSMP  
 > **Date:** 2026-08-20
 
 ---
