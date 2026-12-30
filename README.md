@@ -8,7 +8,7 @@ Portfolio site: my public labs, design study writing and the reasoning behind bo
 
 | Lab | What it shows |
 | --- | --- |
-| [cloud-vuln-lab](https://github.com/Bigbadlonewolf/cloud-vuln-lab) | Two scanners against planted flaws; 190 → 0 Nessus Critical/High, fixes proved by re-scan |
+| [cloud-vuln-lab](https://github.com/Bigbadlonewolf/cloud-vuln-lab) | Two scanners against planted flaws; 190 → 0 Nessus Critical/High, all ten planted flaws confirmed fixed by re-scan |
 | [harbor-point-tech-risk-lab](https://github.com/Bigbadlonewolf/harbor-point-tech-risk-lab) | Technology risk program for a fictional New York bank |
 | [vuln-mgmt-lab](https://github.com/Bigbadlonewolf/vuln-mgmt-lab) | Home VM program; 10/10 P1 fixed, MTTR 1.6 days |
 

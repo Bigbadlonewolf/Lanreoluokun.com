@@ -11,7 +11,7 @@ title = "Vulnerability Management & Technology Risk"
   email = "lanreolu88@gmail.com"
   location = "New York, NY"
   certifications = ["CISSP", "CCSP", "CISM", "ISSMP", "CHCSS 310"]
-  employers = ["LOG(N) Pacific", "ATBOD", "First Bank of Nigeria (Head of Retail Banking)", "British American Tobacco"]
+  employers = ["LOG(N) Pacific", "ATBOD", "First Bank of Nigeria (Senior Relationship Manager)", "British American Tobacco"]
 
 [markup.goldmark.renderer]
   unsafe = true

@@ -14,7 +14,7 @@ Targeting vulnerability management and technology risk roles at banks, fintechs,
 
 [LinkedIn](https://linkedin.com/in/lanre-oluokun) · [GitHub](https://github.com/Bigbadlonewolf) · [Email](mailto:lanreolu88@gmail.com)
 
-I find vulnerabilities, rank them by real risk, and track them to closure. CVSS, CISA KEV, EPSS and asset criticality set the order, not the scanner's color. Before security I spent nine years at First Bank of Nigeria, ending as Head of Retail Banking across four branches, where audits and regulatory exams were part of the job.
+I find vulnerabilities, rank them by real risk, and track them to closure. CVSS, CISA KEV, EPSS and asset criticality set the order, not the scanner's color. Before security I spent nine years at First Bank of Nigeria as Senior Relationship Manager, leading retail banking across four branches, where audits and regulatory exams were part of the job.
 
 ## How I work
 
@@ -42,7 +42,7 @@ Sep 2024 – Present (New York)
 **Cloud Vulnerability Engineer · LOG(N) Pacific**  
 Sep 2023 – Aug 2024 (Contract, Remote)
 
-- Ran vulnerability management across 80–200 Windows and Linux assets with Tenable/Nessus, Qualys and Wazuh.
+- Ran vulnerability management across 80–200 Windows and Linux assets with Tenable Nessus, Qualys and OpenVAS.
 - Ranked findings by CVSS, CISA KEV, EPSS and Tenable VPR, and raised ServiceNow tickets for system owners to fix them.
 - Sent weekly remediation reports to my supervisor and the IT director.
 - Wrote KQL queries in Microsoft Sentinel and worked in Microsoft Defender for Endpoint.
@@ -63,15 +63,11 @@ Jun 2017 – Jan 2021 (Lagos, Nigeria)
 - Founded and ran a logistics business supplying promotional items to Nestlé Nigeria as a third-party supplier.
 - Built a team of 15 and led new-client acquisition and retention.
 
-**Head of Retail Banking · First Bank of Nigeria**  
-Feb 2013 – Mar 2017 (Full-time, Lagos, Nigeria)
+**Senior Relationship Manager · First Bank of Nigeria**  
+Feb 2008 – Mar 2017 (Full-time, Lagos, Nigeria)
 
 - Led retail banking across four branches and 60+ staff.
-- Answered internal audit and Central Bank examination requests and tracked each to closure within its deadline.
-
-**Senior Relationship Manager · First Bank of Nigeria**  
-Feb 2008 – Jan 2013 (Full-time, Lagos, Nigeria)
-
+- Answered internal audit requests and Central Bank enquiries relayed through head office, and tracked each to closure within its deadline.
 - Managed client relationships and ran KYC and customer due diligence.
 
 **IT Help Desk Officer · British American Tobacco**  
@@ -96,7 +92,7 @@ Independent lab work, not client engagements. Set in financial services because 
 
 **What it is:** Five cloud servers with 8 known exploited CVEs (10 instances) and 13 weak settings planted, answer key written before the first scan. Scanned with Nessus and OpenVAS, with and without login.
 
-**Result:** Each scanner found 9 of 10 flaws with login; together 10 of 10. Nessus Critical and High went from 190 to 0, every fix proved by re-scan, two risks formally accepted, and the lab torn down with evidence.
+**Result:** Each scanner found 9 of 10 flaws with login; together 10 of 10. Nessus Critical and High went from 190 to 0, all ten planted flaws confirmed fixed by re-scan, two risks formally accepted, and the lab torn down with evidence.
 
 **Limit:** The servers were built to be vulnerable, so this shows scanner coverage and process, not real-world findings.
 
@@ -133,7 +129,7 @@ Independent lab work, not client engagements. Set in financial services because 
 
 ## Technical skills
 
-- Vulnerability management: Tenable/Nessus, Qualys, OpenVAS, Wazuh, CVSS, CISA KEV, EPSS, POA&M
+- Vulnerability management: Tenable/Nessus, Qualys, OpenVAS, CVSS, CISA KEV, EPSS, POA&M
 - Risk and compliance: risk registers, control testing, NYDFS Part 500, NIST SP 800-53, PCI DSS v4.0, CIS Benchmarks, KYC/CDD
 - Cloud: GCP, Microsoft Azure; AWS for key management only
 - Identity and access: IAM, PAM, RBAC, just-in-time access

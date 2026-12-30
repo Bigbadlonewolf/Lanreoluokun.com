@@ -87,7 +87,7 @@ What survives is the useful part: the audit log of the grant lifecycle *is* the 
 
 The reference build scaffolded Terraform IAM bindings with a CEL expiry condition in v1 — disabled by default (`count = 0`), never applied, never deployed. Replaced by GCP PAM's `max_request_duration` (ADR-005). Shown here as the design the build rejected.
 
-**4. Continuous compliance evidence.** Infrastructure changes pass policy-as-code evaluation in CI before merge, the pattern built in [Compliance as Code](https://github.com/Bigbadlonewolf/COMPLIANCE_AS_CODE): PCI DSS v4.0, SOC 2 and NIST 800-53 mappings, gated jobs, blocking on violation. Compliance posture becomes continuous and version-controlled instead of annual and screenshot-based.
+**4. Continuous compliance evidence.** Infrastructure changes pass policy-as-code evaluation in CI before merge, the pattern built in my Compliance as Code project (private repository): PCI DSS v4.0, SOC 2 and NIST 800-53 mappings, gated jobs, blocking on violation. Compliance posture becomes continuous and version-controlled instead of annual and screenshot-based.
 
 **Mechanism test.**
 

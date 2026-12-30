@@ -43,7 +43,7 @@ Key management also stops being only a confidentiality control and becomes a dis
 
 Key custody first. Who can reach the key, under what conditions, and whether the provider's administrative plane can touch it at all.
 
-Then the evidence chain for the destruction event: what gets logged, who signs it, where it is retained. This is the same evidence-over-assertion discipline behind my [compliance-as-code work](https://github.com/Bigbadlonewolf/COMPLIANCE_AS_CODE). A control that cannot produce evidence is a claim, not a control.
+Then the evidence chain for the destruction event: what gets logged, who signs it, where it is retained. This is the same evidence-over-assertion discipline behind my compliance-as-code work (private repository). A control that cannot produce evidence is a claim, not a control.
 
 ## The principle
 
