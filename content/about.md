@@ -112,7 +112,7 @@ Independent lab work, not client engagements. Set in financial services because 
 
 **What it is:** Metasploitable 2 behind pfSense, scanned with OpenVAS, Nessus and Qualys. Findings ranked by CVSS, CISA KEV, EPSS and asset criticality.
 
-**Result:** 10 of 10 P1 findings fixed in 0–3 days (MTTR 1.6 days), one risk formally accepted, and a Qualys rescan took Urgent findings from 4 to 0. Includes a policy, risk assessments, a POA&M, an SSP-lite and a risk register, plus a Python triage tool with 10 tests passing in GitHub Actions.
+**Result:** 10 of 11 P1 tickets fixed in 0–3 days (MTTR 1.6 days), one accepted in writing, and a Qualys rescan took Urgent findings from 4 to 0. Includes a policy, risk assessments, a POA&M, an SSP-lite and a risk register, plus a Python triage tool with 20 tests passing in GitHub Actions.
 
 **Limit:** The target is built to be vulnerable, so this shows the process, not real-world findings.
 
